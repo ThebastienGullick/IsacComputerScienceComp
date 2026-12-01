@@ -1,6 +1,7 @@
 <h1>The Internet Of Everything Entry</h1>
+<h1> InCO₂ntrol</h1>
 <br>
-<h1>NO AI AT ALL - InCO₂ntrol</h1>
+<h2><strong>NO AI AT ALL</strong> </h2>
 <br>
 <div class="header">
   <h2>Our Project</h2>
