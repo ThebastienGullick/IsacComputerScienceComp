@@ -11,32 +11,30 @@
 ##################################
 
 #please note that these measurements are in kg and are the average numbers /km
-#IT IS IN KM NOT MILES
+#To change to Miles I multiplied the original (km) by 1.609344 to convert it to miles
 
 #Emission factors
-PetrolCarEF = 0.175
-DieselCarEF = 0.173
-ElectricCarEF = 0.035
+PetrolCarEF = 0.175 * 1.609344
+DieselCarEF = 0.173 * 1.609344
+ElectricCarEF = 0.035 * 1.609344
 ######
-LongHaulPlaneEF = 0.15282
-ShortHaulPlaneEF = 0.12576
+LongHaulPlaneEF = 0.15282 * 1.609344
+ShortHaulPlaneEF = 0.12576 * 1.609344
 ######                              #note that this is per passenger, the total is alot higher. I also used the factor for a mid range flight. Might change it later on
-BussesEF = 0.10151          #This is also /passenger
-TrainsEF = 0.0036
-CoachesEF = 0.03948
-TrolleyBusesEF = 0.0225
-TaxisEF = 0.20806
-TramsEF = 0.02121
-FerriesEF = 0.113
-CableCarsEF = 0.03
-
+BussesEF = 0.10151 * 1.609344          #This is also /passenger
+TrainsEF = 0.0036 * 1.609344
+CoachesEF = 0.03948 * 1.609344
+TrolleyBusesEF = 0.0225 * 1.609344
+TaxisEF = 0.20806 * 1.609344
+TramsEF = 0.02121 * 1.609344
+FerriesEF = 0.113 * 1.609344
+CableCarsEF = 0.03 * 1.609344
 
 #Because it is hard to know how far you flew in a plane, I decided to just ask how long they flew and then use the distance = speed * time equation
 #I have taken the average speeds of long haul and short haul flights
-#IT IS IN KM NOT MILES
 
-LongHaulPlaneAvSpeed = 925
-ShortHaulPlaneAvSpeed = 850
+LongHaulPlaneAvSpeed = 925 * 1.609344
+ShortHaulPlaneAvSpeed = 850 * 1.609344
 
 
 #The equation to calculate vehicle emissions is distance * Emission Factor (The Fuel Efficiency is built in) I had to rewrite a bunch of codes and delete variables because I didn't know that ;(
@@ -75,7 +73,7 @@ def ask_cartype():
 def ask_distance_cars():
     while True:
         try:
-            value = float(input("\nHow far did you drive today, in km (include time in traffic), you can estimate   "   ))
+            value = float(input("\nHow far did you drive today, in miles (include time in traffic), you can estimate   "   ))
             if value >= 0:
                 return value
         except ValueError:
@@ -97,7 +95,7 @@ def ask_pttype():
 def ask_distance_pt():
     while True:
         try:
-            value = float(input("\nHow far did you travel today, in km (include time in traffic), you can estimate   "   ))
+            value = float(input("\nHow far did you travel today, in miles (include time in traffic), you can estimate   "   ))
             if value >= 0:
                 return value
         except ValueError:
@@ -114,7 +112,7 @@ def ask_planetype():
         if ansanswer in (1,2):
             return ansanswer
         print("Please enter a valid number   "   )
-        print("Please choose: Long Haul = 1, Short Haul = 2 (Long Haul is more than 3700km or 6-7 hours)   "   )
+        print("Please choose: Long Haul = 1, Short Haul = 2 (Long Haul is around 2650 miles or 6-7 hours)   "   )
 
 def ask_plane_distance():
     while True:
