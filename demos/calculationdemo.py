@@ -47,6 +47,19 @@ ShortHaulPlaneAvSpeed = 850
 ### I am now using it so I don't have to repeat questions and its also foolproof hopefully :)
 #####
 
+#####
+### 1/12/26 I am trying to integrate the codes for Km and Miles into each other to prevent having 2 pieces of seperate code
+#####
+def ask_km_or_miles():
+    while True:
+        try:
+            UnitforMeasurement = str(input("Do you use Miles or Km")
+            if UnitofMeasurement in (1, 2):
+                return UnitofMeasurement
+            print("Please input a valid number    ")
+            print(" Miles = 1, Km = 2 ")
+            
+##########################################################
 def ask_int(prompt):
     while True:
         try:
@@ -126,7 +139,8 @@ def ask_plane_distance():
 ############################################################################################
 # Car Section
 ############################################################################################
-
+print(" Miles = 1, Km = 2 ")
+UnitofMeasurement = ask_km_or_miles()
 numcars = ask_int("How many cars have you driven today?(Put 0 if none)   ")
 totC02carnocar = 0
 
