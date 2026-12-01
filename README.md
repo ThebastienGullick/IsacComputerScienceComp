@@ -1,5 +1,5 @@
 <h1>Our Internet Of Everything Entry: <strong>InCO₂ntrol</strong></h1>
-
+<p style="font-family:'Courier New'"><strong>InCO₂ntrol</strong></p>
 <h2><strong>NO AI AT ALL</strong> </h2>
 <br>
 <div class="header">
