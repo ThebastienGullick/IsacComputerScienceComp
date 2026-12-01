@@ -1,5 +1,4 @@
-<h1>The Internet Of Everything Entry</h1>
-<h1> InCO₂ntrol</h1>
+<h1>The Internet Of Everything Entry:<strong>InCO₂ntrol</strong></h1>
 <br>
 <h2><strong>NO AI AT ALL</strong> </h2>
 <br>
