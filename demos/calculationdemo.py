@@ -56,8 +56,10 @@ def ask_km_or_miles():
             UnitforMeasurement = int(input("Do you use Miles or Km"))
             if UnitofMeasurement in (1, 2):
                 return UnitofMeasurement
+        except ValueError:
+            pass
             print("Please input a valid number    ")
-            print(" Miles = 1, Km = 2 ")
+            print(" Miles = 1, Km = 2    ")
             
 ##########################################################
 def ask_int(prompt):
