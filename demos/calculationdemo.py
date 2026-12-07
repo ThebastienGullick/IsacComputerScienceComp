@@ -49,6 +49,7 @@ ShortHaulPlaneAvSpeed = 850
 
 #####
 ### 1/12/26 I am trying to integrate the codes for Km and Miles into each other to prevent having 2 pieces of seperate code
+###7/12/26 I missed an except statement but I fixed it, hopefully I will never return to this
 #####
 def ask_km_or_miles():
     while True:
