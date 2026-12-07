@@ -1,6 +1,3 @@
-# This is the calculation I made to work in PYTHON
-#You can copy and paste to test
-#The only reason it MIGHT not work is because the lines are too long or trailing whitespace
 
 
 ##################################
@@ -39,18 +36,12 @@ ShortHaulPlaneAvSpeed = 850
 #The equation to calculate vehicle emissions is distance * Emission Factor (The Fuel Efficiency is built in) I had to rewrite a bunch of codes and delete variables because I didn't know that ;(
 
 
-#####
-###Attempting to try and recieve an input for number of cars so I can multiply by emission factor###
-###I had to do it sepeartely from the while loop because I couldnt figure out how to store the first variable :/ ###
-
-### I have learnt how to use the define function (24/11/26) fancy stuff
-### I am now using it so I don't have to repeat questions and its also foolproof hopefully :)
-#####
 
 #####
 ### 1/12/26 I am trying to integrate the codes for Km and Miles into each other to prevent having 2 pieces of seperate code
 ###7/12/26 I missed an except statement but I fixed it, hopefully I will never return to this
 #####
+
 def ask_km_or_miles():
     while True:
         try:
