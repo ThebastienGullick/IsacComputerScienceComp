@@ -1,14 +1,9 @@
 # I copied and pasted the km code to work for miles due to Idris' complaints.
 # 1/12/26 I might be able to integrate this program into the original if I'm good enough....
 
-# This is the calculation I made to work in PYTHON
-#You can copy and paste to test
-#The only reason it MIGHT not work is because the lines are too long or trailing whitespace
-
-
-##################################
-### Carbon Emission calculator ###
-##################################
+############################################
+### Carbon Emission calculator for Miles ###
+############################################
 
 #please note that these measurements are in kg and are the average numbers /km
 #To change to Miles I multiplied the original (km) by 1.609344 to convert it to miles
@@ -39,14 +34,6 @@ ShortHaulPlaneAvSpeed = 850 * 1.609344
 
 #The equation to calculate vehicle emissions is distance * Emission Factor (The Fuel Efficiency is built in) I had to rewrite a bunch of codes and delete variables because I didn't know that ;(
 
-
-#####
-###Attempting to try and recieve an input for number of cars so I can multiply by emission factor###
-###I had to do it sepeartely from the while loop because I couldnt figure out how to store the first variable :/ ###
-
-### I have learnt how to use the define function (24/11/26) fancy stuff
-### I am now using it so I don't have to repeat questions and its also foolproof hopefully :)
-#####
 
 def ask_int(prompt):
     while True:
