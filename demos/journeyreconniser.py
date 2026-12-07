@@ -1,5 +1,6 @@
+# So this is the python versiobn of previous code as we have decided to make it all in python instead
+#' havent completed it ywet ao its not here
+
 ###########################################################
 #                Journey Reconiser Python                 #
 ############################################################
-
-#originall ymade in html but we are turning it titnot python to make it easie rto intirgrate
