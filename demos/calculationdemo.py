@@ -54,7 +54,7 @@ ShortHaulPlaneAvSpeed = 850
 def ask_km_or_miles():
     while True:
         try:
-            UnitforMeasurement = int(input("Do you use Miles or Km"))
+            UnitofMeasurement = int(input("Do you use Miles or Km"))
             if UnitofMeasurement in (1, 2):
                 return UnitofMeasurement
         except ValueError:
