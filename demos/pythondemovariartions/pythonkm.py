@@ -2,6 +2,12 @@
 #You can copy and paste to test
 #The only reason it MIGHT not work is because the lines are too long or trailing whitespace
 
+#######################################################
+#This is the original calculation demo I made, so most of it is annotated heavily
+#It is also the base structure for the miles one and eventually the start of the integrated one at the end
+#Think of it like the JARVIS to the FRIDAY or ultron
+##################################################
+
 
 ##################################
 ### Carbon Emission calculator ###
