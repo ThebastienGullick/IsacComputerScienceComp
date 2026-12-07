@@ -140,7 +140,8 @@ def ask_plane_distance():
 # Car Section
 ############################################################################################
 print(" Miles = 1, Km = 2 ")
-UnitofMeasurement = ask_km_or_miles()
+UnitofMeasurement = ask_int(ask_km_or_miles())
+
 numcars = ask_int("How many cars have you driven today?(Put 0 if none)   ")
 totC02carnocar = 0
 
