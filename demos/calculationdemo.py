@@ -55,7 +55,7 @@ def ask_km_or_miles():
     while True:
         try:
             UnitofMeasurement = int(input("Do you use Miles or Km"))
-            if UnitofMeasurement in (1, 2):
+            if UnitfofMeasurement in (1, 2):
                 return UnitofMeasurement
         except ValueError:
             pass
