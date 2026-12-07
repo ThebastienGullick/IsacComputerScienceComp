@@ -1,1 +1,5 @@
+InControl
+Our goal with InCO₂ntrol is to help people see their carbon emissions by making calculating and viewing your carbon footprint simple and free, which will then help them make better decisions for the planet if their score is bad!
+InCO₂ntrol takes your GPS readings and uses it to predict when you start a car journey and when it ends. We then use this data and your selected vechicale to predict the emissions from the journey. with our smart python algorithm.
+We then suggest ideas on how to lower it , for example if we notice you take a short drive every day we would suggest walking or even better cycling that Journey instead .
 
