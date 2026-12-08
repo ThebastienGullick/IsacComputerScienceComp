@@ -1,5 +1,3 @@
-
-
 ##################################
 ### Carbon Emission calculator ###
 ##################################
@@ -42,18 +40,6 @@ ShortHaulPlaneAvSpeed = 850
 ###7/12/26 I missed an except statement but I fixed it, hopefully I will never return to this
 #####
 
-def ask_km_or_miles():
-    while True:
-        try:
-            UnitofMeasurement = int(input("Do you use Miles or Km"))
-            if UnitofMeasurement in (1, 2):
-                return UnitofMeasurement                                            #changed all to UnitofMeasurement to make it work and easier to understand
-        except ValueError:                                                          # other use of varibl;e is on like line 128
-            pass                                                                    
-            print("Please input a valid number    ")
-            print(" Miles = 1, Km = 2    ")
-            
-##########################################################
 def ask_int(prompt):
     while True:
         try:
@@ -63,6 +49,16 @@ def ask_int(prompt):
         except ValueError:
             pass
         print("Please enter a valid number"   )
+
+###############################################################
+
+def ask_km_or_miles():
+    while True:
+        UnitofMeasurement = ask_int("Please enter the appropriate number for your preferred unit of distance     ")      #line 135 for other use of the unitfofmeasurement variable instead of unitofmeasurement
+        if UnitofMeasurement in (1, 2):
+            return UnitofMeasurement
+        print("Please input a valid number    ")
+        print(" Miles = 1, Km = 2    ")          
 
 ##################################################################################
 # Define Function for Cars
@@ -133,11 +129,14 @@ def ask_plane_distance():
 ############################################################################################
 # Car Section
 ############################################################################################
-print(" Miles = 1, Km = 2 ")
+print("Miles = 1, Km = 2 ")
 UnitofMeasurement = ask_int(ask_km_or_miles())
+
+##############################################
+##############################################
 if UnitofMeasurement == 1:
 
-    # I could do a def statement but instead, I decided to rewrite all the varaibles instead
+    # I could do a def function and make a conversion code thingy but instead, I decided to rewrite all the varaibles instead
     
     #Emission factors
     PetrolCarEF = 0.175 * 1.609344
@@ -686,3 +685,4 @@ else:
 #25/11/26 I think I have finally finished it, if I haven't Ill be here later - Adam
 #26/11/26 Im back due to some minor erros in the code such as variable names and indentations that I was informed of by Leo - Adam
 #7/12/26 I thinbk I finally managed to integrate the 2 systems... I will be back if something happens I guess. Hopefully something doesn't - Adam
+
