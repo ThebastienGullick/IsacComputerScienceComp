@@ -47,9 +47,9 @@ def ask_km_or_miles():
         try:
             UnitofMeasurement = int(input("Do you use Miles or Km"))
             if UnitofMeasurement in (1, 2):
-                return UnitofMeasurement
-        except ValueError:
-            pass
+                return UnitofMeasurement                                            #changed all to UnitofMeasurement to make it work and easier to understand
+        except ValueError:                                                          # other use of varibl;e is on like line 128
+            pass                                                                    
             print("Please input a valid number    ")
             print(" Miles = 1, Km = 2    ")
             
