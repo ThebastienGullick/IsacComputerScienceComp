@@ -132,6 +132,7 @@ def ask_plane_distance():
 print("Miles = 1, Km = 2 ")
 UnitofMeasurement = ask_km_or_miles()
 
+#8/12/26 I am back because of a stupid mistake.....
 ##############################################
 ##############################################
 if UnitofMeasurement == 1:
