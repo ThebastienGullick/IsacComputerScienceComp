@@ -130,7 +130,7 @@ def ask_plane_distance():
 # Car Section
 ############################################################################################
 print("Miles = 1, Km = 2 ")
-UnitofMeasurement = ask_int(ask_km_or_miles())
+UnitofMeasurement = ask_km_or_miles()
 
 ##############################################
 ##############################################
