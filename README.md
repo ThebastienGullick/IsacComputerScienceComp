@@ -43,7 +43,7 @@
 <div class="to do next">
   <h2>things to do</h2>
   <ul>
-  <li>add a button to see how to reduce co2 emitions.</li>
+  <li>add a button to see how to reduce co2 emitions. <strong>Adam</strong> has done a website link to help reduce CO2 emissions, Ill do a button if you want</li>
   <li>add a bar that turns green yellow red baced on your co2 emotions an dfills up the hifgher it is</li>
   <li>Create a chart to show daily/weekly/monthly/yearly co2 emissions so you can track your overall carbon footprint, gives people a target to beat</li>
   <li>Shows the average CO2 emissions per person so you can compare</li>
