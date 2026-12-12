@@ -1,6 +1,7 @@
 #############
 #Home screen#
 #############
+#this will be the first page you see with #an overview of the project and how to get #to each part
 
 #varibles for later
 x=False
