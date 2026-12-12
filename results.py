@@ -1,8 +1,8 @@
 #############
 #results#
 #############
-#results will be shown herr abd our ideas
-#on how to lower emissions
+#results will be shown here
+#and a plan on how to lower emissions
 
 #varibles for later
 total=0
