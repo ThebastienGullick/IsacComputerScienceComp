@@ -1,0 +1,17 @@
+                    IᑎᑕO₂ᑎTᖇOᒪ
+              Making every journey count.
+
+Our goal with InCO₂ntrol is to help people see their carbon emissions by making calculating and viewing your carbon footprint simple and free, which will then help them make better decisions for the planet if their score is bad!
+InCO₂ntrol takes your GPS readings and uses it to predict when you start a car journey and when it ends. We then use this data and your selected vechicale to predict the emissions from the journey with our smart python algorithm.
+Furthermore, if you feel that the GPS may be an invasion of privacy, we have included an option to manually input your estimated time for how long you have drove, rode a bus or even taken a flight.
+We then suggest ideas on how to lower it , for example if we notice you take a short drive every day we would suggest walking or even better cycling that Journey instead .
+                   ___________________
+
+    𝐒𝐭𝐞𝐩 𝐨𝐧𝐞 𝐨𝐟 𝐥𝐨𝐰𝐞𝐫𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐞𝐟𝐟𝐞𝐜𝐭 𝐨𝐧 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞:
+The first step of lowering your effect on climate change is viewing how much your causing towords it!
+This is where our GPS car journey tracking and emission calulation come in! Just enter in 𝟭 to go to that
+    
+    𝐒𝐭𝐞𝐩 two 𝐨𝐟 𝐥𝐨𝐰𝐞𝐫𝐢𝐧𝐠 𝐲𝐨𝐮𝐫 𝐞𝐟𝐟𝐞𝐜𝐭 𝐨𝐧 𝐜𝐥𝐢𝐦𝐚𝐭𝐞 𝐜𝐡𝐚𝐧𝐠𝐞:
+That number probably shocked you! Now that we have an estimite of our effect climate change, lets come up 
+with a plan to lower that number! Just enter 𝟮 to go to that page!
+                ______________________
