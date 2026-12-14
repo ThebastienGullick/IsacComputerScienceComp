@@ -1,8 +1,8 @@
 #############
-#results#
+#results    #
 #############
 #results will be shown here
-#and a plan on how to lower emissions
+#and then a plan on how to lower emissions
 
 #varibles for later
 total=0
@@ -26,7 +26,7 @@ with open("results.txt", "r") as file:
             total=total+1
             journeys.append(float(line.strip()))
 
-# Print each journey
+################################################the facts##############################################################################################################################
 print(f"Today you went on {total} journeys:")
 print("")
 for i in range(len(journeys)):
@@ -65,7 +65,7 @@ waystolower=waystolower+long
 print(result)
 print()
 but="You"
-
+################################################# annayasis#########################################################################################
 print(f"{dontworry} We also found {waystolower} ways to potentially decrease for c02 emissions")
 print()
 if short != 0:
